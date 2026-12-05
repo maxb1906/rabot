@@ -2,8 +2,6 @@
 
 **Effacement sécurisé certifié des supports de stockage — suite [Établi](https://github.com/maxb1906/etabli) (intervention).**
 
-Nom provisoire (autres propositions : Varlope, Racloir). Cadrage : `docs/cadrages/rabot.md` de l'espace des pistes.
-
 Rabot efface un disque selon NIST SP 800-88 (Clear ou Purge), vérifie le résultat par échantillonnage et remet un
 **certificat d'effacement signé** (Ed25519), livrable RGPD du scénario « Remise d'un poste recyclé ».
 
